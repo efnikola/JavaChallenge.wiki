@@ -1,2 +1,2 @@
-Welcome to the JavaChallenge wiki!
+These are the outputs of the code.
 
